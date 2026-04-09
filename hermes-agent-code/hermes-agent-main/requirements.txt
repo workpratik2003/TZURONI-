@@ -19,7 +19,7 @@ debugpy
 
 # Web tools
 firecrawl-py
-parallel-web>=0.4.2
+parallel-web>=0.3.3
 
 # Image generation
 fal-client
