@@ -5,7 +5,8 @@ from typing import List, Dict
 try:
     from nsepython import nse_block_deals, nse_bulk_deals
 except ImportError:
-    pass
+    def nse_block_deals(): return {"data": []}
+    def nse_bulk_deals(): return {"data": []}
 
 def fetch_recent_deals() -> Dict[str, List[Dict]]:
     """

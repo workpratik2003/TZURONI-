@@ -9,3 +9,11 @@ openai>=1.14.0
 litellm>=1.35.0
 requests>=2.31.0
 
+# Analytics & Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+psycopg2-binary>=2.9.9
+pytest>=8.0.0
+openpyxl>=3.1.0
+nbformat>=5.9.0
+nbconvert>=7.14.0

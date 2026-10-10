@@ -5,3 +5,8 @@ __pycache__/
 .DS_Store
 .vscode/
 hermes-agent.zip
+
+# Analytics & Testing
+analytics/data/*.csv
+.pytest_cache/
+.streamlit/
